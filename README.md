@@ -8,9 +8,10 @@ Challenge II. In state-of-the-art science, methods such as data normalization (M
 
 Challenge III. In real-life scenarios, clients with a balanced amount of data are almost impossible. Some nodes will have a few units of samples while others might have thousands. Some nodes might have 90% of class X while others might have 90% of class Y. We must ponder these divergences to ensure stable learning on our server model.
 
-This study will be divided into two blocks:
-A: Standard CNN finetuned with ResNet50 on the LungHist700 DS + Federated Learning with Dirichlet-skew on the LungHist700 DS
-B: Standard CNN finetuned with ResNet50 on a concatenated DS of LungHist700 + LC25000 + Federated Learning with domain-skew on the concatenated DS
+This study will be divided into two blocks
+
+**A:** Standard CNN finetuned with ResNet50 on the LungHist700 DS + Federated Learning with Dirichlet-skew on the LungHist700 DS
+**B:** Standard CNN finetuned with ResNet50 on a concatenated DS of LungHist700 + LC25000 + Federated Learning with domain-skew on the concatenated DS
 
 All classifications will consist of the following classes:
 
